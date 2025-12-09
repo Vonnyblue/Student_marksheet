@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 public class marksheet {
     public static void main(String args []){
@@ -73,7 +72,7 @@ public class marksheet {
             subjectTotals[j] = sum;
             subjectAverages[j] = sum / students_no;
         }
-        int countA = 0, countB = 0, countC = 0, countD = 0 ,countF=0;
+        int countA = 0, countB = 0, countC = 0, countD = 0 ,countE=0 , countF=0;
 
         for(int index= 0; index<students_no; index++){
             switch (grades[index]){
@@ -81,6 +80,7 @@ public class marksheet {
                 case "B": countB++; break;
                 case "C": countC++; break;
                 case "D": countD++; break;
+                case "E" : countE++;break ;
                 case "F": countF++; break;
             }
         }
